@@ -1,0 +1,21 @@
+app/
+ ├─ _layout.tsx             → RootLayout (choisit Auth ou Tabs)
+ ├─ (auth)/                 → toutes les pages non-connectées
+ │    ├─ login.tsx
+ │    ├─ register.tsx
+ │    └─ _layout.tsx        → layout du auth
+ ├─ (tabs)/                 → toutes les pages connectées
+ │    ├─ _layout.tsx
+ │    ├─ home.tsx
+ │    └─ profile.tsx
+ └─ modal.tsx
+
+firebase/
+ └─ config.js
+
+Context/
+ └─ AuthContext.tsx
+
+assets/
+ └─ images/
+

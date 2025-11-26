@@ -1,35 +1,35 @@
-import { Tabs } from 'expo-router';
-import React from 'react';
+import { Stack, useRouter } from "expo-router";
+import { Image, TouchableOpacity } from "react-native";
+const userAvatar = require("@/assets/images/background/mim.jpg");
 
-import { HapticTab } from '@/components/haptic-tab';
-import { IconSymbol } from '@/components/ui/icon-symbol';
-import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
+export default function TabsLayout() {
+  const router = useRouter();
 
   return (
-    <Tabs
+    <Stack
       screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
-        headerShown: false,
-        tabBarButton: HapticTab,
-      }}>
-      <Tabs.Screen
-        name="index"
-        options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="explore"
-        options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
-        }}
-      />
-    </Tabs>
+        headerTitleAlign: "center",
+        headerTitle: "homeScreen",
+        headerStyle: {
+          // height: 80, // agrandit le header
+          backgroundColor: "#0d92f1ff",
+        },
+        headerRight: () => (
+          <TouchableOpacity
+            onPress={() => router.push("/Profile")}
+            style={{ paddingTop: 35, marginTop: -5 }}
+          >
+            <Image
+              source={userAvatar}
+              style={{ width: 70, height: 70, borderRadius: 70, flex: 10 }}
+            />
+          </TouchableOpacity>
+        ),
+      }}
+    >
+      <Stack.Screen name="home" />
+      <Stack.Screen name="Profile" />
+      {/* <Stack.Screen name="modal" /> */}
+    </Stack>
   );
 }

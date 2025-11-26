@@ -1,0 +1,262 @@
+[debug] [2025-11-19T20:59:48.953Z] ----------------------------------------------------------------------
+[debug] [2025-11-19T20:59:48.964Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-19T20:59:48.965Z] CLI Version:   14.25.1
+[debug] [2025-11-19T20:59:48.965Z] Platform:      win32
+[debug] [2025-11-19T20:59:48.966Z] Node Version:  v22.20.0
+[debug] [2025-11-19T20:59:48.967Z] Time:          Wed Nov 19 2025 21:59:48 GMT+0100 (heure normale d’Afrique de l’Ouest)
+[debug] [2025-11-19T20:59:48.967Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-19T20:59:49.259Z] Object "/emulators/storage" in "firebase.json" has unknown property: {"additionalProperty":"rules"}
+[debug] [2025-11-19T20:59:49.264Z] Object "/emulators/storage" in "firebase.json" has unknown property: {"additionalProperty":"rules"}
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\NOAH FRANCOIS\Documents\projet_power_0\TO-DO-app\ReactNativeExpo\expo-react3
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-19T21:00:26.488Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-19T21:00:26.488Z] > authorizing via signed-in user (mimbangfrancois123@gmail.com)
+[debug] [2025-11-19T21:00:26.490Z] Checked if tokens are valid: false, expires at: 1763570812269
+[debug] [2025-11-19T21:00:26.490Z] Checked if tokens are valid: false, expires at: 1763570812269
+[debug] [2025-11-19T21:00:26.491Z] > refreshing access token with scopes: []
+[debug] [2025-11-19T21:00:26.494Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-19T21:00:26.494Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-19T21:00:27.803Z] *** [apiv2] error from fetch(https://www.googleapis.com/oauth2/v3/token, {"headers":{},"method":"POST","body":{"_overheadLength":545,"_valueLength":212,"_valuesToMeasure":[],"writable":false,"readable":true,"dataSize":0,"maxDataSize":2097152,"pauseStreams":true,"_released":true,"_streams":[],"_currentStream":null,"_insideLoop":false,"_pendingNext":false,"_boundary":"--------------------------9c369ef6e05b9fcccb369434","_events":{},"_eventsCount":1}}): FetchError: request to https://www.googleapis.com/oauth2/v3/token failed, reason: getaddrinfo ENOTFOUND www.googleapis.com
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2025-11-19T21:00:27.805Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2025-11-19T21:00:27.834Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\auth.js:167:12)
+    at refreshTokens (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\auth.js:591:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getAccessToken (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:42:18)
+    at async Client.addAuthHeader (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:169:21)
+    at async Client.request (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:120:34)
+    at async getFirebaseProject (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:357:21)
+    at async usingProject (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\features\project.js:79:16)
+    at async Object.doSetup (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\features\project.js:30:9)
+    at async init (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\index.js:77:13)
+[error] 
+[error] Error: Failed to get Firebase project react-expo3. Please make sure the project exists and your account has permission to access it.
+[debug] [2025-11-19T21:00:45.857Z] ----------------------------------------------------------------------
+[debug] [2025-11-19T21:00:45.868Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-19T21:00:45.870Z] CLI Version:   14.25.1
+[debug] [2025-11-19T21:00:45.870Z] Platform:      win32
+[debug] [2025-11-19T21:00:45.870Z] Node Version:  v22.20.0
+[debug] [2025-11-19T21:00:45.871Z] Time:          Wed Nov 19 2025 22:00:45 GMT+0100 (heure normale d’Afrique de l’Ouest)
+[debug] [2025-11-19T21:00:45.872Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-19T21:00:46.157Z] Object "/emulators/storage" in "firebase.json" has unknown property: {"additionalProperty":"rules"}
+[debug] [2025-11-19T21:00:46.162Z] Object "/emulators/storage" in "firebase.json" has unknown property: {"additionalProperty":"rules"}
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\NOAH FRANCOIS\Documents\projet_power_0\TO-DO-app\ReactNativeExpo\expo-react3
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-19T21:01:04.672Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-19T21:01:04.672Z] > authorizing via signed-in user (mimbangfrancois123@gmail.com)
+[debug] [2025-11-19T21:01:04.674Z] Checked if tokens are valid: false, expires at: 1763570812269
+[debug] [2025-11-19T21:01:04.674Z] Checked if tokens are valid: false, expires at: 1763570812269
+[debug] [2025-11-19T21:01:04.675Z] > refreshing access token with scopes: []
+[debug] [2025-11-19T21:01:04.677Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-19T21:01:04.677Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-19T21:01:10.268Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-19T21:01:10.268Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-19T21:01:10.353Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/react-expo3 [none]
+[debug] [2025-11-19T21:01:12.503Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/react-expo3 200
+[debug] [2025-11-19T21:01:12.504Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/react-expo3 {"projectId":"react-expo3","projectNumber":"464302167213","displayName":"react-expo3","name":"projects/react-expo3","resources":{"hostingSite":"react-expo3"},"state":"ACTIVE","etag":"1_a6084bd6-4f4b-418a-9c8c-64e28d60c24b"}
+[info] i  Using project react-expo3 (react-expo3) . 
+[info] 
+=== Dataconnect Setup
+[debug] [2025-11-19T21:01:12.573Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:12.574Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:12.575Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/react-expo3/billingInfo [none]
+[debug] [2025-11-19T21:01:14.139Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/react-expo3/billingInfo 200
+[debug] [2025-11-19T21:01:14.139Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/react-expo3/billingInfo {"name":"projects/react-expo3/billingInfo","projectId":"react-expo3","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[debug] [2025-11-19T21:01:14.144Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:14.144Z] Checked if tokens are valid: true, expires at: 1763589669269
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-11-19T21:01:14.147Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:14.147Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:14.148Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-19T21:01:14.148Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/react-expo3
+[debug] [2025-11-19T21:01:14.153Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com [none]
+[debug] [2025-11-19T21:01:14.153Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com x-goog-quota-user=projects/react-expo3
+[debug] [2025-11-19T21:01:16.496Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-11-19T21:01:16.497Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API firebasedataconnect.googleapis.com. Enabling now... 
+[debug] [2025-11-19T21:01:16.499Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:16.500Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:16.500Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com:enable [none]
+[debug] [2025-11-19T21:01:16.501Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com:enable x-goog-quota-user=projects/react-expo3
+[debug] [2025-11-19T21:01:16.526Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com 200
+[debug] [2025-11-19T21:01:16.526Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API sqladmin.googleapis.com. Enabling now... 
+[debug] [2025-11-19T21:01:16.528Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:16.528Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:16.529Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com:enable [none]
+[debug] [2025-11-19T21:01:16.529Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com:enable x-goog-quota-user=projects/react-expo3
+[debug] [2025-11-19T21:01:17.595Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com:enable 200
+[debug] [2025-11-19T21:01:17.595Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/firebasedataconnect.googleapis.com:enable [omitted]
+[debug] [2025-11-19T21:01:18.847Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com:enable 200
+[debug] [2025-11-19T21:01:18.848Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/react-expo3/services/sqladmin.googleapis.com:enable [omitted]
+[debug] [2025-11-19T21:01:28.907Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:28.908Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:28.908Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/-/services [none]
+[debug] [2025-11-19T21:01:31.037Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/-/services 200
+[debug] [2025-11-19T21:01:31.038Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/-/services {}
+[info] i  : ensuring required API cloudaicompanion.googleapis.com is enabled... 
+[debug] [2025-11-19T21:01:56.615Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:56.616Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:01:56.616Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/cloudaicompanion.googleapis.com [none]
+[debug] [2025-11-19T21:01:56.617Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/cloudaicompanion.googleapis.com x-goog-quota-user=projects/react-expo3
+[debug] [2025-11-19T21:01:58.692Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/cloudaicompanion.googleapis.com 200
+[debug] [2025-11-19T21:01:58.693Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/react-expo3/services/cloudaicompanion.googleapis.com [omitted]
+[info] +  : required API cloudaicompanion.googleapis.com is enabled 
+[debug] [2025-11-19T21:02:49.698Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:02:49.699Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:02:49.699Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations [none]
+[debug] [2025-11-19T21:02:51.731Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations 200
+[debug] [2025-11-19T21:02:51.732Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations {"locations":[{"name":"projects/react-expo3/locations/asia-east1","locationId":"asia-east1","displayName":"Taiwan"},{"name":"projects/react-expo3/locations/asia-east2","locationId":"asia-east2","displayName":"Hong Kong"},{"name":"projects/react-expo3/locations/asia-northeast1","locationId":"asia-northeast1","displayName":"Tokyo"},{"name":"projects/react-expo3/locations/asia-northeast2","locationId":"asia-northeast2","displayName":"Osaka"},{"name":"projects/react-expo3/locations/asia-northeast3","locationId":"asia-northeast3","displayName":"Seoul"},{"name":"projects/react-expo3/locations/asia-south1","locationId":"asia-south1","displayName":"Mumbai"},{"name":"projects/react-expo3/locations/asia-southeast1","locationId":"asia-southeast1","displayName":"Singapore"},{"name":"projects/react-expo3/locations/asia-southeast2","locationId":"asia-southeast2","displayName":"Jakarta"},{"name":"projects/react-expo3/locations/australia-southeast1","locationId":"australia-southeast1","displayName":"Sydney"},{"name":"projects/react-expo3/locations/australia-southeast2","locationId":"australia-southeast2","displayName":"Melbourne"},{"name":"projects/react-expo3/locations/europe-central2","locationId":"europe-central2","displayName":"Warsaw"},{"name":"projects/react-expo3/locations/europe-north1","locationId":"europe-north1","displayName":"Finland"},{"name":"projects/react-expo3/locations/europe-southwest1","locationId":"europe-southwest1","displayName":"Madrid"},{"name":"projects/react-expo3/locations/europe-west1","locationId":"europe-west1","displayName":"Belgium"},{"name":"projects/react-expo3/locations/europe-west2","locationId":"europe-west2","displayName":"London"},{"name":"projects/react-expo3/locations/europe-west3","locationId":"europe-west3","displayName":"Frankfurt"},{"name":"projects/react-expo3/locations/europe-west4","locationId":"europe-west4","displayName":"Netherlands"},{"name":"projects/react-expo3/locations/europe-west6","locationId":"europe-west6","displayName":"Zurich"},{"name":"projects/react-expo3/locations/europe-west8","locationId":"europe-west8","displayName":"Milan"},{"name":"projects/react-expo3/locations/europe-west9","locationId":"europe-west9","displayName":"Paris"},{"name":"projects/react-expo3/locations/me-west1","locationId":"me-west1","displayName":"Tel Aviv"},{"name":"projects/react-expo3/locations/northamerica-northeast1","locationId":"northamerica-northeast1","displayName":"Montréal"},{"name":"projects/react-expo3/locations/northamerica-northeast2","locationId":"northamerica-northeast2","displayName":"Toronto"},{"name":"projects/react-expo3/locations/southamerica-east1","locationId":"southamerica-east1","displayName":"São Paulo"},{"name":"projects/react-expo3/locations/southamerica-west1","locationId":"southamerica-west1","displayName":"Santiago"},{"name":"projects/react-expo3/locations/us-central1","locationId":"us-central1","displayName":"Iowa"},{"name":"projects/react-expo3/locations/us-east1","locationId":"us-east1","displayName":"South Carolina"},{"name":"projects/react-expo3/locations/us-east4","locationId":"us-east4","displayName":"Northern Virginia"},{"name":"projects/react-expo3/locations/us-south1","locationId":"us-south1","displayName":"Dallas"},{"name":"projects/react-expo3/locations/us-west1","locationId":"us-west1","displayName":"Oregon"},{"name":"projects/react-expo3/locations/us-west2","locationId":"us-west2","displayName":"Los Angeles"},{"name":"projects/react-expo3/locations/us-west3","locationId":"us-west3","displayName":"Salt Lake City"},{"name":"projects/react-expo3/locations/us-west4","locationId":"us-west4","displayName":"Las Vegas"}]}
+[info] +  dataconnect: Detected existing apps . (web) 
+[debug] [2025-11-19T21:03:14.666Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:03:14.667Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:03:14.668Z] >>> [apiv2][query] POST https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/europe-west9/services service_id=expo-react3
+[debug] [2025-11-19T21:03:14.668Z] >>> [apiv2][body] POST https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/europe-west9/services {"name":"projects/react-expo3/locations/europe-west9/services/expo-react3"}
+[debug] [2025-11-19T21:03:50.202Z] *** [apiv2] error from fetch(https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/europe-west9/services?service_id=expo-react3, {"headers":{},"method":"POST","body":"{\"name\":\"projects/react-expo3/locations/europe-west9/services/expo-react3\"}"}): FetchError: request to https://firebasedataconnect.googleapis.com/v1/projects/react-expo3/locations/europe-west9/services?service_id=expo-react3 failed, reason: Client network socket disconnected before secure TLS connection was established
+[debug] [2025-11-19T21:03:55.218Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-11-19T21:04:09.340Z] ----------------------------------------------------------------------
+[debug] [2025-11-19T21:04:09.350Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-11-19T21:04:09.351Z] CLI Version:   14.25.1
+[debug] [2025-11-19T21:04:09.352Z] Platform:      win32
+[debug] [2025-11-19T21:04:09.352Z] Node Version:  v22.20.0
+[debug] [2025-11-19T21:04:09.353Z] Time:          Wed Nov 19 2025 22:04:09 GMT+0100 (heure normale d’Afrique de l’Ouest)
+[debug] [2025-11-19T21:04:09.354Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-19T21:04:09.644Z] Object "/emulators/storage" in "firebase.json" has unknown property: {"additionalProperty":"rules"}
+[debug] [2025-11-19T21:04:09.650Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-19T21:04:09.650Z] > authorizing via signed-in user (mimbangfrancois123@gmail.com)
+[debug] [2025-11-19T21:04:09.716Z] openjdk version "25" 2025-09-16 LTS
+
+[debug] [2025-11-19T21:04:09.717Z] OpenJDK Runtime Environment Temurin-25+36 (build 25+36-LTS)
+OpenJDK 64-Bit Server VM Temurin-25+36 (build 25+36-LTS, mixed mode, sharing)
+
+[debug] [2025-11-19T21:04:09.728Z] Parsed Java major version: 25
+[info] i  emulators: Starting emulators: auth, firestore, database, storage {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, firestore, database, storage"}}
+[debug] [2025-11-19T21:04:09.747Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-19T21:04:09.747Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-19T21:04:09.747Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-19T21:04:09.747Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-19T21:04:09.747Z] [database] Database Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-19T21:04:09.748Z] [storage] Storage Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-19T21:04:09.748Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"database":[{"address":"127.0.0.1","family":"IPv4","port":9000}],"storage":[{"address":"127.0.0.1","family":"IPv4","port":9199}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-11-19T21:04:09.753Z] Emulator locator file path: C:\Users\NOAHFR~1\AppData\Local\Temp\hub-react-expo3.json
+[debug] [2025-11-19T21:04:09.753Z] [hub] writing locator at C:\Users\NOAHFR~1\AppData\Local\Temp\hub-react-expo3.json
+[warn] !  firestore: Cloud Firestore rules file C:\Users\NOAH FRANCOIS\Documents\projet_power_0\TO-DO-app\ReactNativeExpo\expo-react3\firestore.rules specified in firebase.json does not exist. {"metadata":{"emulator":{"name":"firestore"},"message":"Cloud Firestore rules file \u001b[1mC:\\Users\\NOAH FRANCOIS\\Documents\\projet_power_0\\TO-DO-app\\ReactNativeExpo\\expo-react3\\firestore.rules\u001b[22m specified in firebase.json does not exist."}}
+[warn] !  firestore: The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration. {"metadata":{"emulator":{"name":"firestore"},"message":"The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration."}}
+[debug] [2025-11-19T21:04:09.764Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-11-19T21:04:09.764Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2025-11-19T21:04:09.764Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\NOAH FRANCOIS\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.19.8.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--project_id","react-expo3","--single_project_mode",true],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\NOAH FRANCOIS\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.19.8.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--project_id\",\"react-expo3\",\"--single_project_mode\",true],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[debug] [2025-11-19T21:04:10.137Z] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by io.netty.util.internal.PlatformDependent0$4 (file:/C:/Users/NOAH%20FRANCOIS/.cache/firebase/emulators/cloud-firestore-emulator-v1.19.8.jar)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$4
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+ {"metadata":{"emulator":{"name":"firestore"},"message":"WARNING: A terminally deprecated method in sun.misc.Unsafe has been called\nWARNING: sun.misc.Unsafe::objectFieldOffset has been called by io.netty.util.internal.PlatformDependent0$4 (file:/C:/Users/NOAH%20FRANCOIS/.cache/firebase/emulators/cloud-firestore-emulator-v1.19.8.jar)\nWARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$4\nWARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release\r\n"}}
+[debug] [2025-11-19T21:04:11.093Z] Nov 19, 2025 10:04:11 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start
+INFO: Started WebSocket server on ws://127.0.0.1:9150
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 19, 2025 10:04:11 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start\r\nINFO: Started WebSocket server on ws://127.0.0.1:9150\r\n"}}
+[debug] [2025-11-19T21:04:11.140Z] API endpoint: http:// {"metadata":{"emulator":{"name":"firestore"},"message":"API endpoint: http://"}}
+[debug] [2025-11-19T21:04:11.141Z] 127.0.0.1:8080
+If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:
+
+   export FIRESTORE_EMULATOR_HOST=127.0.0.1:8080
+
+If you are running a Firestore in Datastore Mode project, run:
+
+   export DATASTORE_EMULATOR_HOST=127.0.0.1:8080
+
+Note: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.
+Dev App Server is now running.
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"127.0.0.1:8080\nIf you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:\r\n\n   export FIRESTORE_EMULATOR_HOST=127.0.0.1:8080\n\nIf you are running a Firestore in Datastore Mode project, run:\r\n\n   export DATASTORE_EMULATOR_HOST=127.0.0.1:8080\n\nNote: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.\r\nDev App Server is now running.\n\r\n"}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[debug] [2025-11-19T21:04:11.212Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:04:11.213Z] Checked if tokens are valid: true, expires at: 1763589669269
+[debug] [2025-11-19T21:04:11.215Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/react-expo3 [none]
+[debug] [2025-11-19T21:04:20.511Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/react-expo3, {"headers":{},"method":"GET","signal":{"reason":""}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/react-expo3 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com
+[debug] [2025-11-19T21:04:20.512Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/react-expo3 (original: request to https://firebase.googleapis.com/v1beta1/projects/react-expo3 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com)
+[debug] [2025-11-19T21:04:20.512Z] Failed to retrieve default database instance: {"name":"FirebaseError","children":[],"exit":2,"message":"Failed to get Firebase project react-expo3. Please make sure the project exists and your account has permission to access it.","original":{"name":"FirebaseError","children":[],"exit":1,"message":"Failed to make request to https://firebase.googleapis.com/v1beta1/projects/react-expo3","original":{"message":"request to https://firebase.googleapis.com/v1beta1/projects/react-expo3 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com","type":"system","errno":"ENOTFOUND","code":"ENOTFOUND"},"status":500},"status":500} {"metadata":{"emulator":{"name":"database"},"message":"Failed to retrieve default database instance: {\"name\":\"FirebaseError\",\"children\":[],\"exit\":2,\"message\":\"Failed to get Firebase project react-expo3. Please make sure the project exists and your account has permission to access it.\",\"original\":{\"name\":\"FirebaseError\",\"children\":[],\"exit\":1,\"message\":\"Failed to make request to https://firebase.googleapis.com/v1beta1/projects/react-expo3\",\"original\":{\"message\":\"request to https://firebase.googleapis.com/v1beta1/projects/react-expo3 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com\",\"type\":\"system\",\"errno\":\"ENOTFOUND\",\"code\":\"ENOTFOUND\"},\"status\":500},\"status\":500}"}}
+[debug] [2025-11-19T21:04:20.514Z] database rules config:  [{"instance":"react-expo3-default-rtdb","rules":"C:\\Users\\NOAH FRANCOIS\\Documents\\projet_power_0\\TO-DO-app\\ReactNativeExpo\\expo-react3\\database.rules.json"}]
+[debug] [2025-11-19T21:04:20.526Z] Ignoring unsupported arg: projectId {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: projectId"}}
+[debug] [2025-11-19T21:04:20.527Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-11-19T21:04:20.527Z] Ignoring unsupported arg: rules {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: rules"}}
+[debug] [2025-11-19T21:04:20.527Z] Starting Database Emulator with command {"binary":"java","args":["-Duser.language=en","-jar","C:\\Users\\NOAH FRANCOIS\\.cache\\firebase\\emulators\\firebase-database-emulator-v4.11.2.jar","--host","127.0.0.1","--port",9000,"--single_project_mode","Warning"],"optionalArgs":["port","host","functions_emulator_port","functions_emulator_host","single_project_mode"],"joinArgs":false,"shell":false,"port":9000} {"metadata":{"emulator":{"name":"database"},"message":"Starting Database Emulator with command {\"binary\":\"java\",\"args\":[\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\NOAH FRANCOIS\\\\.cache\\\\firebase\\\\emulators\\\\firebase-database-emulator-v4.11.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",9000,\"--single_project_mode\",\"Warning\"],\"optionalArgs\":[\"port\",\"host\",\"functions_emulator_port\",\"functions_emulator_host\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":9000}"}}
+[info] i  database: Database Emulator logging to database-debug.log {"metadata":{"emulator":{"name":"database"},"message":"Database Emulator logging to \u001b[1mdatabase-debug.log\u001b[22m"}}
+[debug] [2025-11-19T21:04:21.771Z] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by akka.util.Unsafe (file:/C:/Users/NOAH%20FRANCOIS/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar)
+WARNING: Please consider reporting this to the maintainers of class akka.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+ {"metadata":{"emulator":{"name":"database"},"message":"WARNING: A terminally deprecated method in sun.misc.Unsafe has been called\nWARNING: sun.misc.Unsafe::objectFieldOffset has been called by akka.util.Unsafe (file:/C:/Users/NOAH%20FRANCOIS/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar)\nWARNING: Please consider reporting this to the maintainers of class akka.util.Unsafe\nWARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release\r\n"}}
+[debug] [2025-11-19T21:04:21.928Z] 22:04:21.933 [NamespaceSystem-akka.actor.default-dispatcher-6] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+ {"metadata":{"emulator":{"name":"database"},"message":"22:04:21.933 [NamespaceSystem-akka.actor.default-dispatcher-6] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started\r\n"}}
+[debug] [2025-11-19T21:04:22.121Z] 22:04:22.127 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+ {"metadata":{"emulator":{"name":"database"},"message":"22:04:22.127 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000\r\n"}}
+[debug] [2025-11-19T21:04:29.687Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] i  emulators: Shutting down emulators. {"metadata":{"emulator":{"name":"hub"},"message":"Shutting down emulators."}}
+[info] i  database: Stopping Database Emulator {"metadata":{"emulator":{"name":"database"},"message":"Stopping Database Emulator"}}
+[warn] !  Database Emulator has exited upon receiving signal: SIGINT 
+[info] i  firestore: Stopping Firestore Emulator {"metadata":{"emulator":{"name":"firestore"},"message":"Stopping Firestore Emulator"}}
+[warn] !  Firestore Emulator has exited upon receiving signal: SIGINT 
+[info] i  auth: Stopping Authentication Emulator {"metadata":{"emulator":{"name":"auth"},"message":"Stopping Authentication Emulator"}}
+[info] i  hub: Stopping emulator hub {"metadata":{"emulator":{"name":"hub"},"message":"Stopping emulator hub"}}
+[debug] [2025-11-19T21:04:29.719Z] Emulator locator file path: C:\Users\NOAHFR~1\AppData\Local\Temp\hub-react-expo3.json
+[debug] [2025-11-19T21:04:29.722Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[debug] [2025-11-19T21:04:34.740Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\NOAH FRANCOIS\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
